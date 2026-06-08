@@ -1,0 +1,265 @@
+{
+  "results": {
+    "egolife_service_scq_timestamped_streaming_trigger": {
+      "alias": "egolife_service_scq_timestamped_streaming_trigger",
+      "em,none": 0.0,
+      "em_stderr,none": "N/A",
+      "em_stderr_clt,none": 0.0,
+      "em_stderr_clustered,none": "N/A",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A",
+      "acc_stderr_clt,none": 0.0,
+      "acc_stderr_clustered,none": "N/A",
+      "f1,none": 0.0,
+      "f1_stderr,none": "N/A",
+      "f1_stderr_clt,none": 0.0,
+      "f1_stderr_clustered,none": "N/A",
+      "service_rate,none": [],
+      "service_rate_stderr,none": [],
+      "service_rate_30s_linear,none": 0.0,
+      "service_rate_30s_linear_stderr,none": "N/A",
+      "service_rate_30s_linear_stderr_clt,none": NaN,
+      "service_rate_30s_linear_stderr_clustered,none": "N/A",
+      "service_rate_45s_linear,none": 0.0,
+      "service_rate_45s_linear_stderr,none": "N/A",
+      "service_rate_45s_linear_stderr_clt,none": NaN,
+      "service_rate_45s_linear_stderr_clustered,none": "N/A",
+      "service_rate_10s_full_20s_linear,none": 0.0,
+      "service_rate_10s_full_20s_linear_stderr,none": "N/A",
+      "service_rate_10s_full_20s_linear_stderr_clt,none": NaN,
+      "service_rate_10s_full_20s_linear_stderr_clustered,none": "N/A",
+      "service_rate_15s_full_30s_linear,none": 0.0,
+      "service_rate_15s_full_30s_linear_stderr,none": "N/A",
+      "service_rate_15s_full_30s_linear_stderr_clt,none": NaN,
+      "service_rate_15s_full_30s_linear_stderr_clustered,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "egolife_service_scq_timestamped_streaming_trigger": []
+  },
+  "configs": {
+    "egolife_service_scq_timestamped_streaming_trigger": {
+      "task": "egolife_service_scq_timestamped_streaming_trigger",
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "/mnt/users/fengbailong-20250924/Video_timestamp/egolife_service_scq/egolife_service_scq_timestamped_sample.json"
+        }
+      },
+      "test_split": "test",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function llm_service_scq_doc_to_visual at 0x7f58a9fdd580>",
+      "doc_to_text": "<function llm_service_scq_streaming_trigger_doc_to_text at 0x7f58a9fdeac0>",
+      "doc_to_target": "<function llm_service_scq_doc_to_target at 0x7f58a9fec360>",
+      "doc_to_messages": "<function llm_service_scq_streaming_trigger_doc_to_messages at 0x7f58a9fdc180>",
+      "process_results": "<function llm_service_scq_process_results at 0x7f58a9fee0c0>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "em",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58a9fef740>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58aa008d60>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "f1",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58aa00a340>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "service_rate_30s_linear",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58aa00b920>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "service_rate_45s_linear",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58a9e28f40>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "service_rate_10s_full_20s_linear",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58a9e2a520>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "service_rate_15s_full_30s_linear",
+          "aggregation": "<function llm_service_scq_aggregate_results at 0x7f58a9e2bb00>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 64,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "score_key": "score",
+      "metadata": {
+        "version": 0.1,
+        "dataset_mode": "egolife",
+        "service_task_type": "scq",
+        "streaming_eval": true,
+        "trigger_prompt": true
+      },
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": ""
+        },
+        "pre_prompt": "",
+        "post_prompt": ""
+      }
+    }
+  },
+  "versions": {
+    "egolife_service_scq_timestamped_streaming_trigger": 0.1
+  },
+  "n-shot": {
+    "egolife_service_scq_timestamped_streaming_trigger": 0
+  },
+  "higher_is_better": {
+    "egolife_service_scq_timestamped_streaming_trigger": {
+      "em": true,
+      "acc": true,
+      "f1": true,
+      "service_rate_30s_linear": true,
+      "service_rate_45s_linear": true,
+      "service_rate_10s_full_20s_linear": true,
+      "service_rate_15s_full_30s_linear": true
+    }
+  },
+  "n-samples": {
+    "egolife_service_scq_timestamped_streaming_trigger": {
+      "original": 50,
+      "effective": 50
+    }
+  },
+  "config": {
+    "model": "streaming_external",
+    "model_args": "runner=/mnt/users/fengbailong-20250924/streaming_service_eval/runners/flash_vstream_runner.py,python=/mnt/public/apps/miniconda3/envs/flash-vstream/bin/python,model_path=/mnt/users/fengbailong-20250924/models/Flash-VStream-7b,stream_fps=1,tick_seconds=10,persistent_runner=true,tmp_dir=/mnt/users/fengbailong-20250924/streaming_service_eval/tmp_flash_vstream_scq_50_twostage,timeout=0",
+    "batch_size": "1",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": null,
+    "offset": 0,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": "",
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234,
+    "resolved_cli_args": {
+      "config": "",
+      "model": "streaming_external",
+      "tasks": "egolife_service_scq_timestamped_streaming_trigger",
+      "model_args": "runner=/mnt/users/fengbailong-20250924/streaming_service_eval/runners/flash_vstream_runner.py,python=/mnt/public/apps/miniconda3/envs/flash-vstream/bin/python,model_path=/mnt/users/fengbailong-20250924/models/Flash-VStream-7b,stream_fps=1,tick_seconds=10,persistent_runner=true,tmp_dir=/mnt/users/fengbailong-20250924/streaming_service_eval/tmp_flash_vstream_scq_50_twostage,timeout=0",
+      "launcher_args": null,
+      "num_fewshot": null,
+      "batch_size": "1",
+      "max_batch_size": null,
+      "device": null,
+      "output_path": "/mnt/users/fengbailong-20250924/lmms_eval_outputs/Flash-VStream-7b/scq_timestamped_50_twostage",
+      "limit": null,
+      "offset": 0,
+      "use_cache": null,
+      "cache_requests": null,
+      "check_integrity": false,
+      "write_out": false,
+      "log_samples": true,
+      "wandb_log_samples": false,
+      "log_samples_suffix": "model_outputs",
+      "system_instruction": null,
+      "apply_chat_template": false,
+      "fewshot_as_multiturn": false,
+      "show_config": false,
+      "include_path": null,
+      "gen_kwargs": "",
+      "reasoning_tags": "[[\"<think>\", \"</think>\"], [\"<analysis>\", \"</analysis>\"]]",
+      "verbosity": "INFO",
+      "wandb_args": "",
+      "timezone": "Asia/Singapore",
+      "hf_hub_log_args": ",output_path=/mnt/users/fengbailong-20250924/lmms_eval_outputs/Flash-VStream-7b/scq_timestamped_50_twostage",
+      "predict_only": false,
+      "seed": [
+        0,
+        1234,
+        1234,
+        1234
+      ],
+      "trust_remote_code": false,
+      "process_with_media": false,
+      "agentic_trace_mode": "basic",
+      "force_simple": false,
+      "tui": false,
+      "repeats": 1,
+      "baseline": null,
+      "max_tokens": null,
+      "power_analysis": false,
+      "effect_size": 0.03,
+      "alpha": 0.05,
+      "power": 0.8,
+      "correlation": 0.5,
+      "std_a": null,
+      "std_b": null
+    }
+  },
+  "git_hash": null,
+  "git_branch": null,
+  "lmms_eval_version": "unknown@unknown",
+  "date": "20260603_182417",
+  "usage": {},
+  "efficiency": {
+    "by_task": {
+      "egolife_service_scq_timestamped_streaming_trigger": {
+        "docs": 50.0,
+        "docs_with_token_counts": 0.0,
+        "total_input_tokens": 0.0,
+        "total_output_tokens": 0.0,
+        "total_tokens": 0.0,
+        "total_correct_score": 0.0,
+        "avg_output_tokens_per_sample": 0.0,
+        "tokens_per_correct_answer": null
+      }
+    },
+    "overall": {
+      "docs": 50.0,
+      "docs_with_token_counts": 0.0,
+      "total_input_tokens": 0.0,
+      "total_output_tokens": 0.0,
+      "total_tokens": 0.0,
+      "total_correct_score": 0.0,
+      "avg_output_tokens_per_sample": 0.0,
+      "tokens_per_correct_answer": null
+    }
+  },
+  "task_hashes": {
+    "egolife_service_scq_timestamped_streaming_trigger": "972b634c01cb0602eba513489b5262184a1745cf22d02f1e1a1ebc04aaf3d148"
+  },
+  "model_source": "streaming_external",
+  "model_name": "/mnt/users/fengbailong-20250924/models/Flash-VStream-7b",
+  "model_name_sanitized": "models__Flash-VStream-7b",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 2274661.907573022,
+  "end_time": 2276239.649980498,
+  "total_evaluation_time_seconds": "1577.7424074760638"
+}

@@ -1,0 +1,62 @@
+task: teleego_service_tf
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: /mnt/users/fengbailong-20250924/llm-service/qa/teleego_service_tf.json
+test_split: test
+output_type: generate_until
+
+# Chat model path.
+doc_to_messages: !function utils.llm_service_tf_teleego_doc_to_messages
+
+# Legacy/simple fallback fields.
+doc_to_visual: !function utils.llm_service_tf_teleego_doc_to_visual
+doc_to_text: !function utils.llm_service_tf_doc_to_text
+doc_to_target: !function utils.llm_service_tf_doc_to_target
+
+process_results: !function utils.llm_service_tf_process_results
+
+generation_kwargs:
+  max_new_tokens: 128
+  temperature: 0
+  top_p: 1.0
+  do_sample: false
+  until:
+    - "<|im_end|>"
+    - "</s>"
+
+metric_list:
+  - metric: em
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: acc
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: f1
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: service_rate
+    aggregation: !function utils.llm_service_tf_aggregate_service_rate
+    higher_is_better: true
+
+lmms_eval_specific_kwargs:
+  default:
+    pre_prompt: ""
+    post_prompt: ""
+  qwen2_5_vl:
+    pre_prompt: ""
+    post_prompt: "\nReturn the final JSON object now."
+  qwen3_vl:
+    pre_prompt: ""
+    post_prompt: "\nReturn the final JSON object now."
+  qwen3_5:
+    pre_prompt: ""
+    post_prompt: "\nReturn the final JSON object now."
+
+metadata:
+  version: 1.1
+  dataset_mode: teleego
+  service_task_type: tf
+  service_rate_window_seconds_default: 5
+  service_rate_decay_default: linear
+  notes: "Use SERVICE_TF_VIDEO_ROOT=/mnt/users/fengbailong-20250924/llm-service/videos, or override SERVICE_TF_VIDEO_DIR for a single task."

@@ -1,0 +1,12 @@
+{
+  "model_path": "/mnt/users/fengbailong-20250924/models/Flash-VStream-7b",
+  "video_path": "/mnt/users/fengbailong-20250924/Video_timestamp/egolife_service_scq/videos/egolife_service_scq_q1021_timestamped.mp4",
+  "original_fps": 19.983347210657787,
+  "video_frames": 3600,
+  "sample_fps": 1.0,
+  "sampled_frames": 180,
+  "sampled_first_index": 0,
+  "sampled_last_index": 3580,
+  "prompt": "Describe the video in detail. Mention the main scene, actions, objects, and any visible timestamp overlay.",
+  "caption": "The video shows a person holding a cell phone and taking a picture of a woman who is standing in front of a refrigerator. The woman is wearing a white shirt and is standing in a supermarket. The person holding the cell phone is standing in front of a refrigerator, and there is a clock visible in the background. The video seems to be taken in a supermarket, and the woman is standing in front of a refrigerator. The person holding the cell phone is taking a picture of the woman, and the video ends with the person holding the cell phone. The video does not show any other significant actions or objects, and the focus is solely on the woman and the person taking the picture. The video seems to be a casual snapshot"
+}

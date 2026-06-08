@@ -1,0 +1,42 @@
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: /mnt/users/fengbailong-20250924/llm_service_timestamp/qa/egolife_service_mcq_timestamped_4choice_full.json
+
+task: egolife_service_mcq_timestamped_4choice_full
+test_split: test
+output_type: generate_until
+
+doc_to_messages: !function utils.llm_service_mcq_doc_to_messages
+
+doc_to_visual: !function utils.llm_service_mcq_doc_to_visual
+doc_to_text: !function utils.llm_service_mcq_doc_to_text
+
+doc_to_target: !function utils.llm_service_mcq_doc_to_target
+process_results: !function utils.llm_service_mcq_process_results
+
+generation_kwargs:
+  max_new_tokens: 16
+  temperature: 0
+  top_p: 1.0
+  num_beams: 1
+  do_sample: false
+
+metric_list:
+  - metric: em
+    aggregation: !function utils.llm_service_mcq_aggregate_results
+    higher_is_better: true
+  - metric: acc
+    aggregation: !function utils.llm_service_mcq_aggregate_results
+    higher_is_better: true
+  - metric: f1
+    aggregation: !function utils.llm_service_mcq_aggregate_results
+    higher_is_better: true
+
+lmms_eval_specific_kwargs:
+  default:
+    pre_prompt: ""
+    post_prompt: ""
+
+metadata:
+  version: 0.0

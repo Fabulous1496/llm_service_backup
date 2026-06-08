@@ -1,0 +1,225 @@
+{
+  "results": {
+    "teleego_service_mcq_timestamped_4choice_full": {
+      "alias": "teleego_service_mcq_timestamped_4choice_full",
+      "em,none": 0.1498371335504886,
+      "em_stderr,none": "N/A",
+      "em_stderr_clt,none": 0.020403284286426793,
+      "em_stderr_clustered,none": "N/A",
+      "acc,none": 0.5195439739413681,
+      "acc_stderr,none": "N/A",
+      "acc_stderr_clt,none": 0.014548163517182426,
+      "acc_stderr_clustered,none": "N/A",
+      "f1,none": 0.5228013029315961,
+      "f1_stderr,none": "N/A",
+      "f1_stderr_clt,none": 0.014593575513068084,
+      "f1_stderr_clustered,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "teleego_service_mcq_timestamped_4choice_full": []
+  },
+  "configs": {
+    "teleego_service_mcq_timestamped_4choice_full": {
+      "task": "teleego_service_mcq_timestamped_4choice_full",
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "/mnt/users/fengbailong-20250924/llm_service_timestamp/qa/teleego_service_mcq_timestamped_4choice_full.json"
+        }
+      },
+      "test_split": "test",
+      "full_docs": false,
+      "process_results_use_image": false,
+      "doc_to_visual": "<function llm_service_mcq_doc_to_visual at 0x7f7b7c7dc680>",
+      "doc_to_text": "<function llm_service_mcq_doc_to_text at 0x7f7b7c7dd080>",
+      "doc_to_target": "<function llm_service_mcq_doc_to_target at 0x7f7b7195fd80>",
+      "doc_to_messages": "<function llm_service_mcq_doc_to_messages at 0x7f7b7c7deb60>",
+      "process_results": "<function llm_service_mcq_process_results at 0x7f7b44b4cf40>",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "em",
+          "aggregation": "<function llm_service_mcq_aggregate_results at 0x7f7b44b4dda0>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc",
+          "aggregation": "<function llm_service_mcq_aggregate_results at 0x7f7b44b4eb60>",
+          "higher_is_better": true
+        },
+        {
+          "metric": "f1",
+          "aggregation": "<function llm_service_mcq_aggregate_results at 0x7f7b44b4f920>",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 16,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "num_beams": 1,
+        "do_sample": false,
+        "until": [
+          "\n\n"
+        ]
+      },
+      "repeats": 1,
+      "should_decontaminate": false,
+      "score_key": "score",
+      "metadata": {
+        "version": 0.0
+      },
+      "lmms_eval_specific_kwargs": {
+        "default": {
+          "pre_prompt": "",
+          "post_prompt": ""
+        },
+        "pre_prompt": "",
+        "post_prompt": ""
+      }
+    }
+  },
+  "versions": {
+    "teleego_service_mcq_timestamped_4choice_full": 0.0
+  },
+  "n-shot": {
+    "teleego_service_mcq_timestamped_4choice_full": 0
+  },
+  "higher_is_better": {
+    "teleego_service_mcq_timestamped_4choice_full": {
+      "em": true,
+      "acc": true,
+      "f1": true
+    }
+  },
+  "n-samples": {
+    "teleego_service_mcq_timestamped_4choice_full": {
+      "original": 307,
+      "effective": 307
+    }
+  },
+  "config": {
+    "model": "qwen3_vl",
+    "model_args": "pretrained=./models/Qwen3-VL-8B-Instruct,max_num_frames=400",
+    "batch_size": "1",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": null,
+    "offset": 0,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": "",
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234,
+    "resolved_cli_args": {
+      "config": "",
+      "model": "qwen3_vl",
+      "tasks": "teleego_service_mcq_timestamped_4choice_full",
+      "model_args": "pretrained=./models/Qwen3-VL-8B-Instruct,max_num_frames=400",
+      "launcher_args": null,
+      "num_fewshot": null,
+      "batch_size": "1",
+      "max_batch_size": null,
+      "device": null,
+      "output_path": "/mnt/users/fengbailong-20250924/lmms_eval_outputs/Qwen3-VL-8B/teleego_mcq_timestamped_4choice_full",
+      "limit": null,
+      "offset": 0,
+      "use_cache": null,
+      "cache_requests": null,
+      "check_integrity": false,
+      "write_out": false,
+      "log_samples": true,
+      "wandb_log_samples": false,
+      "log_samples_suffix": "model_outputs",
+      "system_instruction": null,
+      "apply_chat_template": false,
+      "fewshot_as_multiturn": false,
+      "show_config": false,
+      "include_path": null,
+      "gen_kwargs": "",
+      "reasoning_tags": "[[\"<think>\", \"</think>\"], [\"<analysis>\", \"</analysis>\"]]",
+      "verbosity": "INFO",
+      "wandb_args": "",
+      "timezone": "Asia/Singapore",
+      "hf_hub_log_args": ",output_path=/mnt/users/fengbailong-20250924/lmms_eval_outputs/Qwen3-VL-8B/teleego_mcq_timestamped_4choice_full",
+      "predict_only": false,
+      "seed": [
+        0,
+        1234,
+        1234,
+        1234
+      ],
+      "trust_remote_code": false,
+      "process_with_media": false,
+      "agentic_trace_mode": "basic",
+      "force_simple": false,
+      "tui": false,
+      "repeats": 1,
+      "baseline": null,
+      "max_tokens": null,
+      "power_analysis": false,
+      "effect_size": 0.03,
+      "alpha": 0.05,
+      "power": 0.8,
+      "correlation": 0.5,
+      "std_a": null,
+      "std_b": null
+    }
+  },
+  "git_hash": null,
+  "git_branch": null,
+  "lmms_eval_version": "unknown@unknown",
+  "date": "20260603_211249",
+  "throughput": {
+    "total_gen_tokens": 912,
+    "total_elapsed_time": 11176.968333482742,
+    "avg_speed": 0.08159636609758747,
+    "avg_rank": 0.0
+  },
+  "usage": {},
+  "efficiency": {
+    "by_task": {
+      "teleego_service_mcq_timestamped_4choice_full": {
+        "docs": 307.0,
+        "docs_with_token_counts": 307.0,
+        "total_input_tokens": 0.0,
+        "total_output_tokens": 912.0,
+        "total_tokens": 912.0,
+        "total_correct_score": 159.5,
+        "avg_output_tokens_per_sample": 2.970684039087948,
+        "tokens_per_correct_answer": 5.717868338557993
+      }
+    },
+    "overall": {
+      "docs": 307.0,
+      "docs_with_token_counts": 307.0,
+      "total_input_tokens": 0.0,
+      "total_output_tokens": 912.0,
+      "total_tokens": 912.0,
+      "total_correct_score": 159.5,
+      "avg_output_tokens_per_sample": 2.970684039087948,
+      "tokens_per_correct_answer": 5.717868338557993
+    }
+  },
+  "task_hashes": {
+    "teleego_service_mcq_timestamped_4choice_full": "4c6ecd0face02da35e07bf18c04e3b35fa3c6aed2a4e99d4e595c749c3b29a39"
+  },
+  "model_source": "qwen3_vl",
+  "model_name": "./models/Qwen3-VL-8B-Instruct",
+  "model_name_sanitized": "models__Qwen3-VL-8B-Instruct",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 4258435.904114701,
+  "end_time": 4326015.222669098,
+  "total_evaluation_time_seconds": "67579.31855439674"
+}

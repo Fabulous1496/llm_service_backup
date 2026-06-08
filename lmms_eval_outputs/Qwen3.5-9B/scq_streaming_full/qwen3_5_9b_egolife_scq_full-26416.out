@@ -1,0 +1,72 @@
+节点: lyg0371
+CUDA_VISIBLE_DEVICES=2,3
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-9742ae30-2462-572e-acd9-b3b19bfe4b8d)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-abee9fe1-04b6-b7a4-1e00-f5374c5b9be7)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-db1e546d-d143-f464-3e27-fa6d11d2c437)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-e5c48e48-6615-c5d4-53c4-9bd8422b1c4c)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-54a7d330-a0fe-ba47-6f89-745d82213be6)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-3f494d20-33f7-0149-6110-c3a03edb6e00)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-1ee2ce8b-25c2-36ed-c43f-23401786c41f)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-f1b200e6-279e-3b44-0ef3-b5b3795bfb42)
+当前 Python: /mnt/public/apps/miniconda3/envs/lmms-eval/bin/python
+Python 3.12.13
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                     /mnt/public/apps/miniconda3
+AE                       /mnt/public/apps/miniconda3/envs/AE
+LPRNet                   /mnt/public/apps/miniconda3/envs/LPRNet
+cfdscore                 /mnt/public/apps/miniconda3/envs/cfdscore
+clipaway                 /mnt/public/apps/miniconda3/envs/clipaway
+cmmd                     /mnt/public/apps/miniconda3/envs/cmmd
+codex-env                /mnt/public/apps/miniconda3/envs/codex-env
+dLLM                     /mnt/public/apps/miniconda3/envs/dLLM
+efficient_lora           /mnt/public/apps/miniconda3/envs/efficient_lora
+evaluate                 /mnt/public/apps/miniconda3/envs/evaluate
+fastwam                  /mnt/public/apps/miniconda3/envs/fastwam
+flash-vstream            /mnt/public/apps/miniconda3/envs/flash-vstream
+flux                     /mnt/public/apps/miniconda3/envs/flux
+gcpo_janus               /mnt/public/apps/miniconda3/envs/gcpo_janus
+gcpo_llamagen            /mnt/public/apps/miniconda3/envs/gcpo_llamagen
+grounding                /mnt/public/apps/miniconda3/envs/grounding
+hypir                    /mnt/public/apps/miniconda3/envs/hypir
+kelin                    /mnt/public/apps/miniconda3/envs/kelin
+lama-py39                /mnt/public/apps/miniconda3/envs/lama-py39
+llada_v                  /mnt/public/apps/miniconda3/envs/llada_v
+lmms-eval            *   /mnt/public/apps/miniconda3/envs/lmms-eval
+logic                    /mnt/public/apps/miniconda3/envs/logic
+lsdir-sam2               /mnt/public/apps/miniconda3/envs/lsdir-sam2
+motiondirector           /mnt/public/apps/miniconda3/envs/motiondirector
+objectclear              /mnt/public/apps/miniconda3/envs/objectclear
+of_env                   /mnt/public/apps/miniconda3/envs/of_env
+omnieraser               /mnt/public/apps/miniconda3/envs/omnieraser
+omnipaint                /mnt/public/apps/miniconda3/envs/omnipaint
+outpainting-env          /mnt/public/apps/miniconda3/envs/outpainting-env
+ppt                      /mnt/public/apps/miniconda3/envs/ppt
+qvg                      /mnt/public/apps/miniconda3/envs/qvg
+qwen25vl                 /mnt/public/apps/miniconda3/envs/qwen25vl
+rala-explore             /mnt/public/apps/miniconda3/envs/rala-explore
+repaint                  /mnt/public/apps/miniconda3/envs/repaint
+ropecraft                /mnt/public/apps/miniconda3/envs/ropecraft
+smarteraser              /mnt/public/apps/miniconda3/envs/smarteraser
+swift                    /mnt/public/apps/miniconda3/envs/swift
+swift_pack               /mnt/public/apps/miniconda3/envs/swift_pack
+synthtext                /mnt/public/apps/miniconda3/envs/synthtext
+timechat                 /mnt/public/apps/miniconda3/envs/timechat
+vbench                   /mnt/public/apps/miniconda3/envs/vbench
+Qwen3VL                  /mnt/users/fengbailong-20250924/conda/envs/Qwen3VL
+a4sben                   /mnt/users/fengbailong-20250924/conda/envs/a4sben
+bimba                    /mnt/users/fengbailong-20250924/conda/envs/bimba
+dispider                 /mnt/users/fengbailong-20250924/conda/envs/dispider
+streamingvlm-infer       /mnt/users/fengbailong-20250924/conda/envs/streamingvlm-infer
+
+[32m2026-06-04 21:29:02[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate[0m:[36m475[0m - [1mVerbosity set to INFO[0m
+[32m2026-06-04 21:29:09[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate_single[0m:[36m594[0m - [1mEvaluation tracker args: {'output_path': '/mnt/users/fengbailong-20250924/lmms_eval_outputs/Qwen3.5-9B/scq_streaming_full'}[0m
+[32m2026-06-04 21:29:09[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate_single[0m:[36m678[0m - [1mSelected Tasks: ['egolife_service_scq_streaming_full'][0m
+[32m2026-06-04 21:29:09[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36msimple_evaluate[0m:[36m323[0m - [1mSetting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234[0m
+[32m2026-06-04 21:29:34[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36mevaluate[0m:[36m865[0m - [1mRunning on rank 0 (local rank 0)[0m
+[32m2026-06-04 21:29:34[0m | [1mINFO    [0m | [36mlmms_eval.api.task[0m:[36mbuild_all_requests[0m:[36m469[0m - [1mBuilding contexts for egolife_service_scq_streaming_full on rank 0...[0m
+[32m2026-06-04 21:29:34[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36mevaluate[0m:[36m994[0m - [1mRunning generate_until requests[0m
+[32m2026-06-04 21:29:48[0m | [31m[1mERROR   [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate[0m:[36m564[0m - [31m[1mError during evaluation: CUDA out of memory. Tried to allocate 2.25 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.32 GiB is free. Process 2040336 has 12.79 GiB memory in use. Process 3191767 has 12.79 GiB memory in use. Process 404167 has 19.94 GiB memory in use. Including non-PyTorch memory, this process has 32.40 GiB memory in use. Of the allocated memory 31.25 GiB is allocated by PyTorch, and 668.63 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables). Please set `--verbosity=DEBUG` to get more information.[0m

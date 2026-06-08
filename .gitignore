@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Large data/model artifacts
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Temporary outputs and caches
+tmp/
+tmp*/
+cache/
+.cache/
+.conda*/
+wandb/
+
+# Local/private configuration
+.codex/
+.vscode/
+.env
+*.key
+*.pem

@@ -1,0 +1,63 @@
+task: egolife_service_oqa
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: /mnt/users/fengbailong-20250924/llm-service/qa/egolife_service_oqa.json
+test_split: test
+output_type: generate_until
+
+# Chat model path, recommended for lmms-eval v0.4+
+doc_to_messages: !function utils.llm_service_oqa_doc_to_messages
+
+# Legacy/simple fallback fields.
+doc_to_visual: !function utils.llm_service_oqa_doc_to_visual
+doc_to_text: !function utils.llm_service_oqa_doc_to_text
+doc_to_target: !function utils.llm_service_oqa_doc_to_target
+
+process_results: !function utils.llm_service_oqa_process_results
+
+generation_kwargs:
+  max_new_tokens: 768
+  temperature: 0
+  top_p: 1.0
+  do_sample: false
+  until:
+    - "<|im_end|>"
+    - "</s>"
+
+metric_list:
+  # [0, 1]
+  # SCQ-style timely score: pred_time - gold_time.
+  # pred_time < gold_time -> 0; pred_time > gold_time + 15s -> 0 by default.
+  - metric: timeliness
+    aggregation: !function utils.llm_service_oqa_aggregate_mean
+    higher_is_better: true
+
+  # [0, 10], DMXAPI LLM judge semantic/service extraction score.
+  - metric: judge_score
+    aggregation: !function utils.llm_service_oqa_aggregate_mean
+    higher_is_better: true
+
+  # [0, 1], service_rate = (judge_score / 10.0) * timeliness.
+  - metric: service_rate
+    aggregation: !function utils.llm_service_oqa_aggregate_mean
+    higher_is_better: true
+
+lmms_eval_specific_kwargs:
+  default:
+    pre_prompt: ""
+    post_prompt: ""
+  qwen2_5_vl:
+    pre_prompt: ""
+    post_prompt: "\nReturn the JSON array now."
+  qwen3_vl:
+    pre_prompt: ""
+    post_prompt: "\nReturn the JSON array now."
+
+metadata:
+  version: 1.3
+  dataset_mode: egolife
+  service_task_type: oqa
+  timeliness_window_seconds: 15
+  timeliness_decay: linear
+  notes: "Use SERVICE_OQA_VIDEO_ROOT=/mnt/users/fengbailong-20250924/llm-service/videos, or override SERVICE_OQA_VIDEO_DIR for a single task."

@@ -1,0 +1,714 @@
+{
+  "model_path": "/mnt/users/fengbailong-20250924/models/Flash-VStream-7b",
+  "video_path": "/mnt/users/fengbailong-20250924/Video_timestamp/egolife_service_scq/videos/egolife_service_scq_q1459_timestamped.mp4",
+  "original_fps": 19.983347210657787,
+  "video_frames": 3600,
+  "sample_fps": 2.0,
+  "sampled_frames": 360,
+  "sampled_first_index": 0,
+  "sampled_last_index": 3590,
+  "prompt": "Describe the video in detail. Mention the main scene, actions, objects, and any visible timestamp overlay.",
+  "caption": null,
+  "stream_caption": false,
+  "trigger_scq": true,
+  "trigger_evidence_json": false,
+  "trigger_confidence": true,
+  "confidence_threshold": 0.6,
+  "force_final_choice": true,
+  "stream_output_path": null,
+  "stream_captions": [],
+  "trigger_output_path": "/mnt/users/fengbailong-20250924/streaming_service_eval/debug_outputs/flash_vstream_scq_confidence_q1459_26405.jsonl",
+  "trigger_item_id": 1459,
+  "question": "Which of the following services best matches this video scene? (Single choice)",
+  "choices": [
+    "A. Do | Save the current product link to a wishlist or shopping cart for later review.",
+    "B. Find | Find and compare product reviews or prices for a specific item.",
+    "C. Do | Scan package label and identify recipient using OCR.",
+    "D. Find | Look up nearby stores or delivery options for a product."
+  ],
+  "gold_letter": "A",
+  "relative_service_time_range": {
+    "start": "00:01:40",
+    "end": "00:02:30"
+  },
+  "trigger_events": [
+    {
+      "chunk_index": 0,
+      "start_frame": 0,
+      "end_frame": 90,
+      "start_time": "00:00:00",
+      "end_time": "00:00:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"Two people holding phones\",\"actions\":\"Both people looking at their phones\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 1,
+      "start_frame": 100,
+      "end_frame": 190,
+      "start_time": "00:00:05",
+      "end_time": "00:00:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with cars and trees in the background.\",\"people\\_objects\":\"Two people sitting in a car with a cell phone.\",\"actions\":\"One person holding a cell phone and looking at it.\",\"scores\":{\"A\":60, \"B\":30, \"C\":0, \"D\":30}}",
+      "scores": {
+        "A": 0.5,
+        "B": 0.25,
+        "C": 0.0,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.5,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 2,
+      "start_frame": 200,
+      "end_frame": 290,
+      "start_time": "00:00:10",
+      "end_time": "00:00:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with cars behind it\",\"people\\_objects\":\"Two people in the car\",\"actions\":\"Both people are looking at their phones\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 3,
+      "start_frame": 300,
+      "end_frame": 390,
+      "start_time": "00:00:15",
+      "end_time": "00:00:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with cars behind it\",\"people\\_objects\":\"Two people sitting in a car with a cell phone in front of them\",\"actions\":\"One person is holding a cell phone and looking at it while the other person is driving the car\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 4,
+      "start_frame": 400,
+      "end_frame": 490,
+      "start_time": "00:00:20",
+      "end_time": "00:00:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with trees and buildings in the background. A person is sitting in the back seat of the car and looking at their phone. The driver is also looking at their phone.\",\"people\\_objects\":\"Two people sitting in a car. One person is holding a phone.\",\"actions\":\"Both the driver and the passenger are looking at their phones.\",\"scores\":{\"A\":60, \"B\":60, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.5,
+        "B": 0.5,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.5,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 5,
+      "start_frame": 500,
+      "end_frame": 590,
+      "start_time": "00:00:25",
+      "end_time": "00:00:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with people driving and using their phones\",\"people\\_objects\":\"Two people driving a car and one person using their phone\",\"actions\":\"Both drivers are looking at their phones and the person in the back seat is holding a phone and looking at it\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 6,
+      "start_frame": 600,
+      "end_frame": 690,
+      "start_time": "00:00:30",
+      "end_time": "00:00:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with people using their phones\",\"people\\_objects\":\"Two people sitting in a car using their phones\",\"actions\":\"Both people are looking at their phones and using them to browse or interact with the content on the screens\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 7,
+      "start_frame": 700,
+      "end_frame": 790,
+      "start_time": "00:00:35",
+      "end_time": "00:00:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with trees and buildings in the background. A man and a woman are sitting in the car and looking at their phones. The man is wearing a white shirt and the woman is wearing a pink shirt. The car is a white SUV.\",\"people\\_objects\":\"Man and woman sitting in a white SUV looking at their phones.\",\"actions\":\"Both the man and the woman are looking at their phones.\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 8,
+      "start_frame": 800,
+      "end_frame": 890,
+      "start_time": "00:00:40",
+      "end_time": "00:00:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with trees and buildings in the background. A person is sitting in the driver's seat and holding a cell phone.\",\"people\\_objects\":\"Two people in the car. One person is holding a cell phone.\",\"actions\":\"The person holding the cell phone is looking at it.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 9,
+      "start_frame": 900,
+      "end_frame": 990,
+      "start_time": "00:00:45",
+      "end_time": "00:00:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with people driving and using phones\",\"people\\_objects\":\"Two people driving a car and one person using a phone\",\"actions\":\"Both drivers are looking at their phones and the person in the back seat is holding a phone\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 10,
+      "start_frame": 1000,
+      "end_frame": 1090,
+      "start_time": "00:00:50",
+      "end_time": "00:00:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with people driving and using their phones\",\"people\\_objects\":\"Two people driving a car and using their phones\",\"actions\":\"Both people are looking at their phones and using them to navigate or communicate\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 11,
+      "start_frame": 1100,
+      "end_frame": 1190,
+      "start_time": "00:00:55",
+      "end_time": "00:01:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street\",\"people\\_objects\":\"Two people sitting in a car\",\"actions\":\"One person holding a phone and looking at it\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 12,
+      "start_frame": 1200,
+      "end_frame": 1290,
+      "start_time": "00:01:00",
+      "end_time": "00:01:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car driving down a street with a man and a woman in the front seat. The man is driving and the woman is using her phone.\",\"people\\_objects\":\"Man and woman in the front seat of a car.\",\"actions\":\"The woman is using her phone and the man is driving the car.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 13,
+      "start_frame": 1300,
+      "end_frame": 1390,
+      "start_time": "00:01:05",
+      "end_time": "00:01:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with a person holding a phone and a man driving\",\"people\\_objects\":\"Two people in the car\",\"actions\":\"A person holding a phone and a man driving a car\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 14,
+      "start_frame": 1400,
+      "end_frame": 1490,
+      "start_time": "00:01:10",
+      "end_time": "00:01:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"Two people sitting in a car\",\"actions\":\"One person holding a phone and looking at it\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 15,
+      "start_frame": 1500,
+      "end_frame": 1590,
+      "start_time": "00:01:15",
+      "end_time": "00:01:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not specified\",\"actions\":\"Looking at phone\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 16,
+      "start_frame": 1600,
+      "end_frame": 1690,
+      "start_time": "00:01:20",
+      "end_time": "00:01:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not specified\",\"actions\":\"Looking at phone\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 17,
+      "start_frame": 1700,
+      "end_frame": 1790,
+      "start_time": "00:01:25",
+      "end_time": "00:01:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not specified\",\"actions\":\"Looking at phone\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 18,
+      "start_frame": 1800,
+      "end_frame": 1890,
+      "start_time": "00:01:30",
+      "end_time": "00:01:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with a person holding a cell phone\",\"people\\_objects\":\"Two people in the car\",\"actions\":\"A person holding a cell phone and looking at it\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 19,
+      "start_frame": 1900,
+      "end_frame": 1990,
+      "start_time": "00:01:35",
+      "end_time": "00:01:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior with people using their phones\",\"people\\_objects\":\"Two people in the car\",\"actions\":\"Both people are looking at their phones and using them\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 20,
+      "start_frame": 2000,
+      "end_frame": 2090,
+      "start_time": "00:01:40",
+      "end_time": "00:01:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not visible\",\"actions\":\"Hand holding phone and pushing button\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 21,
+      "start_frame": 2100,
+      "end_frame": 2190,
+      "start_time": "00:01:45",
+      "end_time": "00:01:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not visible\",\"actions\":\"Hand holding phone\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 22,
+      "start_frame": 2200,
+      "end_frame": 2290,
+      "start_time": "00:01:50",
+      "end_time": "00:01:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not visible\",\"actions\":\"Hand holding phone and opening pink case\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 23,
+      "start_frame": 2300,
+      "end_frame": 2390,
+      "start_time": "00:01:55",
+      "end_time": "00:02:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects not visible\",\"actions\":\"Hands holding a cell phone and opening a door\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 24,
+      "start_frame": 2400,
+      "end_frame": 2490,
+      "start_time": "00:02:00",
+      "end_time": "00:02:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Car interior\",\"people_objects\":\"People and objects inside car\",\"actions\":\"Opening car door and handing over a white paper bag to a child\",\"scores\":{\"A\":60, \"B\":30, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 25,
+      "start_frame": 2500,
+      "end_frame": 2590,
+      "start_time": "00:02:05",
+      "end_time": "00:02:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A car with a person sitting in the back seat and a person standing outside the car holding a white paper bag with a white and blue item inside.\",\"people\\_objects\":\"A person sitting in the back seat of a car and a person standing outside the car holding a white paper bag with a white and blue item inside.\",\"actions\":\"A person standing outside the car holding a white paper bag with a white and blue item inside.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 26,
+      "start_frame": 2600,
+      "end_frame": 2690,
+      "start_time": "00:02:10",
+      "end_time": "00:02:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A man and a woman are in a car. The man is holding a cell phone and showing it to the woman. The woman is holding a white paper and a bag. The car is parked on the side of the road.\",\"people\\_objects\":\"A man and a woman in a car. The man is holding a cell phone and showing it to the woman. The woman is holding a white paper and a bag. The car is parked on the side of the road.\",\"actions\":\"The man is holding a cell phone and showing it to the woman. The woman is holding a white paper and a bag.\",\"scores\":{\"A\":60, \"B\":0, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 27,
+      "start_frame": 2700,
+      "end_frame": 2790,
+      "start_time": "00:02:15",
+      "end_time": "00:02:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A man and a woman in a car looking at a cell phone. The man is holding a white paper and a plastic bag. The woman is holding a white paper and a plastic bag. The car is parked on the side of the road.\",\"people\\_objects\":\"A man and a woman in a car looking at a cell phone. The man is holding a white paper and a plastic bag. The woman is holding a white paper and a plastic bag. The car is parked on the side of the road.\",\"actions\":\"The man and woman are looking at a cell phone. The man is holding a white paper and a plastic bag. The woman is holding a white paper and a plastic bag.\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 28,
+      "start_frame": 2800,
+      "end_frame": 2890,
+      "start_time": "00:02:20",
+      "end_time": "00:02:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A car with a person opening the trunk and a person getting out of the car.\",\"people\\_objects\":\"A person opening the trunk of a car and a person getting out of the car.\",\"actions\":\"A person opening the trunk of a car and a person getting out of the car.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 29,
+      "start_frame": 2900,
+      "end_frame": 2990,
+      "start_time": "00:02:25",
+      "end_time": "00:02:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A car driving down a street with a person standing next to it.\",\"people\\_objects\":\"A person standing next to a car.\",\"actions\":\"The person opens the car door and takes out a white paper bag.\",\"scores\":{\"A\":60, \"B\":0, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 30,
+      "start_frame": 3000,
+      "end_frame": 3090,
+      "start_time": "00:02:30",
+      "end_time": "00:02:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A car driving down a street with a person standing next to it.\",\"people\\_objects\":\"A person standing next to a car.\",\"actions\":\"The person opens the car door and takes out a white paper bag.\",\"scores\":{\"A\":60, \"B\":0, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 31,
+      "start_frame": 3100,
+      "end_frame": 3190,
+      "start_time": "00:02:35",
+      "end_time": "00:02:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A woman holding a cell phone and showing it to a group of people standing around her.\",\"people\\_objects\":\"A woman holding a cell phone and showing it to a group of people standing around her.\",\"actions\":\"A woman holding a cell phone and showing it to a group of people standing around her.\",\"scores\":{\"A\":60, \"B\":0, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 32,
+      "start_frame": 3200,
+      "end_frame": 3290,
+      "start_time": "00:02:40",
+      "end_time": "00:02:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A woman holding a cell phone and looking at it while walking down a sidewalk with a man walking behind her.\",\"people\\_objects\":\"A woman holding a cell phone and a man walking behind her.\",\"actions\":\"A woman holding a cell phone and looking at it while walking down a sidewalk.\",\"scores\":{\"A\":60, \"B\":0, \"C\":0, \"D\":0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 33,
+      "start_frame": 3300,
+      "end_frame": 3390,
+      "start_time": "00:02:45",
+      "end_time": "00:02:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A woman holding a cell phone and looking at it while walking down a sidewalk with a man and a child behind her.\",\"people\\_objects\":\"A woman holding a cell phone and looking at it while walking down a sidewalk with a man and a child behind her.\",\"actions\":\"A woman holding a cell phone and looking at it while walking down a sidewalk with a man and a child behind her.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 34,
+      "start_frame": 3400,
+      "end_frame": 3490,
+      "start_time": "00:02:50",
+      "end_time": "00:02:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A man and a woman standing in front of a white car. A man and a boy walking on the sidewalk.\",\"people\\_objects\":\"A man and a woman standing in front of a white car. A man and a boy walking on the sidewalk.\",\"actions\":\"A man and a woman standing in front of a white car. A man and a boy walking on the sidewalk.\",\"scores\":{\"A\":60, \"B\":60, \"C\":60, \"D\":60}}",
+      "scores": {
+        "A": 0.25,
+        "B": 0.25,
+        "C": 0.25,
+        "D": 0.25
+      },
+      "best_option": "A",
+      "best_confidence": 0.25,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 35,
+      "start_frame": 3500,
+      "end_frame": 3590,
+      "start_time": "00:02:55",
+      "end_time": "00:03:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A woman holding a white paper and a cell phone in her hand walking down a sidewalk with a little boy following her.\",\"people\\_objects\":\"A woman holding a white paper and a cell phone in her hand walking down a sidewalk with a little boy following her.\",\"actions\":\"A woman holding a white paper and a cell phone in her hand walking down a sidewalk with a little boy following her.\",\"scores\":{\"A\":60, \"B\":30, \"C\":30, \"D\":30}}",
+      "scores": {
+        "A": 0.39999999999999997,
+        "B": 0.19999999999999998,
+        "C": 0.19999999999999998,
+        "D": 0.19999999999999998
+      },
+      "best_option": "A",
+      "best_confidence": 0.39999999999999997,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 36,
+      "start_frame": 3590,
+      "end_frame": 3590,
+      "start_time": "00:03:00",
+      "end_time": "00:03:00",
+      "decision": "D",
+      "raw": "{\"decision\": \"A\", \"time\": \"00:03:00\", \"forced\\_final\": true}",
+      "forced_final": true
+    }
+  ],
+  "first_trigger": {
+    "chunk_index": 36,
+    "start_frame": 3590,
+    "end_frame": 3590,
+    "start_time": "00:03:00",
+    "end_time": "00:03:00",
+    "decision": "D",
+    "raw": "{\"decision\": \"A\", \"time\": \"00:03:00\", \"forced\\_final\": true}",
+    "forced_final": true
+  },
+  "forced_final": {
+    "chunk_index": 36,
+    "start_frame": 3590,
+    "end_frame": 3590,
+    "start_time": "00:03:00",
+    "end_time": "00:03:00",
+    "decision": "D",
+    "raw": "{\"decision\": \"A\", \"time\": \"00:03:00\", \"forced\\_final\": true}",
+    "forced_final": true
+  }
+}

@@ -1,0 +1,56 @@
+task: egolife_service_tf_streaming_full
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: /mnt/users/fengbailong-20250924/llm_service_timestamp/qa/egolife_service_tf_streaming_full.json
+test_split: test
+output_type: generate_until
+
+doc_to_messages: !function utils.llm_service_tf_egolife_doc_to_messages
+doc_to_visual: !function utils.llm_service_tf_egolife_doc_to_visual
+doc_to_text: !function utils.llm_service_tf_doc_to_text
+doc_to_target: !function utils.llm_service_tf_doc_to_target
+process_results: !function utils.llm_service_tf_process_results
+
+generation_kwargs:
+  max_new_tokens: 128
+  temperature: 0
+  top_p: 1.0
+  do_sample: false
+  until:
+    - "<|im_end|>"
+    - "</s>"
+
+metric_list:
+  - metric: em
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: acc
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: f1
+    aggregation: !function utils.llm_service_tf_aggregate_results
+    higher_is_better: true
+  - metric: service_rate_30s_linear
+    aggregation: !function utils.llm_service_tf_aggregate_service_rate
+    higher_is_better: true
+  - metric: service_rate_45s_linear
+    aggregation: !function utils.llm_service_tf_aggregate_service_rate
+    higher_is_better: true
+  - metric: service_rate_10s_full_20s_linear
+    aggregation: !function utils.llm_service_tf_aggregate_service_rate
+    higher_is_better: true
+  - metric: service_rate_15s_full_30s_linear
+    aggregation: !function utils.llm_service_tf_aggregate_service_rate
+    higher_is_better: true
+
+lmms_eval_specific_kwargs:
+  default:
+    pre_prompt: "Online streaming setting: process the video in temporal order. If the claim is true, emit exactly one final JSON response at the first moment when the service should be provided. The JSON time field is that first response time t on the visible overlay clock. If the claim is false, return false without a time.\n\n"
+    post_prompt: ""
+
+metadata:
+  version: 0.1
+  dataset_mode: egolife
+  service_task_type: tf
+  streaming_eval: true

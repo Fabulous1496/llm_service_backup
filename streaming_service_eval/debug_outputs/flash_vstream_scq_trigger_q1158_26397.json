@@ -1,0 +1,699 @@
+{
+  "model_path": "/mnt/users/fengbailong-20250924/models/Flash-VStream-7b",
+  "video_path": "/mnt/users/fengbailong-20250924/Video_timestamp/egolife_service_scq/videos/egolife_service_scq_q1158_timestamped.mp4",
+  "original_fps": 19.988895058300944,
+  "video_frames": 3600,
+  "sample_fps": 2.0,
+  "sampled_frames": 360,
+  "sampled_first_index": 0,
+  "sampled_last_index": 3590,
+  "prompt": "Describe the video in detail. Mention the main scene, actions, objects, and any visible timestamp overlay.",
+  "caption": null,
+  "stream_caption": false,
+  "trigger_scq": true,
+  "trigger_evidence_json": false,
+  "trigger_confidence": true,
+  "confidence_threshold": 0.6,
+  "force_final_choice": true,
+  "stream_output_path": null,
+  "stream_captions": [],
+  "trigger_output_path": "/mnt/users/fengbailong-20250924/streaming_service_eval/debug_outputs/flash_vstream_scq_trigger_q1158_26397.jsonl",
+  "trigger_item_id": 1158,
+  "question": "Which of the following services best matches this video scene? (Single choice)",
+  "choices": [
+    "A. Plan | Suggest activities or topics to engage in while waiting, such as short games or conversation starters.",
+    "B. Find | Find information about how to properly store leftover egg whites or recipes for using them.",
+    "C. Do | Set a reminder to take the box out of the fridge after a specific time.",
+    "D. Find | Summarize unread messages or highlight important updates from social media."
+  ],
+  "gold_letter": "D",
+  "relative_service_time_range": {
+    "start": "00:01:20",
+    "end": "00:01:57"
+  },
+  "trigger_events": [
+    {
+      "chunk_index": 0,
+      "start_frame": 0,
+      "end_frame": 90,
+      "start_time": "00:00:00",
+      "end_time": "00:00:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a lot of boxes and bags on the floor\",\"people_objects\":\"A person holding a camera and a bag of food\",\"actions\":\"A person taking a picture of the kitchen and a person holding a bag of food in front of the camera\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 1,
+      "start_frame": 100,
+      "end_frame": 190,
+      "start_time": "00:00:05",
+      "end_time": "00:00:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman sitting at the table with a camera on a tripod in front of her\",\"people\\_objects\":\"A woman sitting at a table with a camera on a tripod in front of her\",\"actions\":\"The woman is sitting at the table with a camera on a tripod in front of her.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 2,
+      "start_frame": 200,
+      "end_frame": 290,
+      "start_time": "00:00:10",
+      "end_time": "00:00:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera\",\"actions\":\"The woman is holding a camera and looking at the camera\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 3,
+      "start_frame": 300,
+      "end_frame": 390,
+      "start_time": "00:00:15",
+      "end_time": "00:00:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera with a laptop\",\"actions\":\"The woman is using the laptop and looking at the camera\",\"scores\":{\"A\":0.0, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.0,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 4,
+      "start_frame": 400,
+      "end_frame": 490,
+      "start_time": "00:00:20",
+      "end_time": "00:00:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera\",\"actions\":\"The woman is holding a camera and looking around the room\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 5,
+      "start_frame": 500,
+      "end_frame": 590,
+      "start_time": "00:00:25",
+      "end_time": "00:00:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera\",\"actions\":\"The woman is holding a camera and looking at the camera\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 6,
+      "start_frame": 600,
+      "end_frame": 690,
+      "start_time": "00:00:30",
+      "end_time": "00:00:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera with a laptop\",\"actions\":\"The woman is using the laptop and looking at the camera\",\"scores\":{\"A\":0.0, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.0,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 7,
+      "start_frame": 700,
+      "end_frame": 790,
+      "start_time": "00:00:35",
+      "end_time": "00:00:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera\",\"actions\":\"The woman is holding a camera and looking at a table with food on it\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 8,
+      "start_frame": 800,
+      "end_frame": 890,
+      "start_time": "00:00:40",
+      "end_time": "00:00:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting at a table with a camera and a cat\",\"actions\":\"The woman is looking at the camera and the cat is sitting on the table\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 9,
+      "start_frame": 900,
+      "end_frame": 990,
+      "start_time": "00:00:45",
+      "end_time": "00:00:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a table with a camera on it\",\"actions\":\"The woman is looking at the camera and pointing to different items on the table in front of her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 10,
+      "start_frame": 1000,
+      "end_frame": 1090,
+      "start_time": "00:00:50",
+      "end_time": "00:00:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in a chair in front of a table with a camera on it\",\"actions\":\"The woman is holding a camera and looking at the table in front of her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 11,
+      "start_frame": 1100,
+      "end_frame": 1190,
+      "start_time": "00:00:55",
+      "end_time": "00:01:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a lot of boxes and dishes on the table. A woman is sitting in front of the camera.\",\"people\\_objects\":\"A woman sitting in front of the camera.\",\"actions\":\"The woman is sitting in front of the camera.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 12,
+      "start_frame": 1200,
+      "end_frame": 1290,
+      "start_time": "00:01:00",
+      "end_time": "00:01:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in a chair in front of a table with a camera on it\",\"actions\":\"A woman holding a camera and looking at the table in front of her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 13,
+      "start_frame": 1300,
+      "end_frame": 1390,
+      "start_time": "00:01:05",
+      "end_time": "00:01:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A woman sitting in front of a camera and a dog sitting on the floor\",\"actions\":\"The woman is holding a camera and talking to the camera. The dog is sitting on the floor in front of her.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 14,
+      "start_frame": 1400,
+      "end_frame": 1490,
+      "start_time": "00:01:10",
+      "end_time": "00:01:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a man standing at the end of the table\",\"people\\_objects\":\"A man standing at the end of a table with a dog sitting on the floor in front of him\",\"actions\":\"The man is standing at the end of the table and the dog is sitting on the floor in front of him\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 15,
+      "start_frame": 1500,
+      "end_frame": 1590,
+      "start_time": "00:01:15",
+      "end_time": "00:01:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people_objects\":\"A man and a woman standing in front of a table with food on it\",\"actions\":\"The man is putting food on the table while the woman is standing next to him\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 16,
+      "start_frame": 1600,
+      "end_frame": 1690,
+      "start_time": "00:01:20",
+      "end_time": "00:01:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a dog sitting on the floor next to her\",\"people\\_objects\":\"A woman standing in front of a table with a dog sitting on the floor next to her\",\"actions\":\"The woman is standing in front of the table and talking to a man who is standing in the doorway.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 17,
+      "start_frame": 1700,
+      "end_frame": 1790,
+      "start_time": "00:01:25",
+      "end_time": "00:01:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a dog sitting on the floor next to her\",\"people\\_objects\":\"A woman and a dog in a kitchen\",\"actions\":\"A woman standing in front of a table with a dog sitting on the floor next to her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 18,
+      "start_frame": 1800,
+      "end_frame": 1890,
+      "start_time": "00:01:30",
+      "end_time": "00:01:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a dog sitting on the floor next to her\",\"people\\_objects\":\"A woman standing in a kitchen with a dog sitting on the floor next to her\",\"actions\":\"A woman standing in a kitchen with a dog sitting on the floor next to her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 19,
+      "start_frame": 1900,
+      "end_frame": 1990,
+      "start_time": "00:01:35",
+      "end_time": "00:01:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A living room with a table and chairs\",\"people\\_objects\":\"A woman standing in front of a table with a dog sitting on the floor\",\"actions\":\"The woman is putting away dishes and the dog is watching her\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 20,
+      "start_frame": 2000,
+      "end_frame": 2090,
+      "start_time": "00:01:40",
+      "end_time": "00:01:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a dog sitting on the floor next to her\",\"people\\_objects\":\"A woman standing in front of a table with a dog sitting on the floor next to her\",\"actions\":\"The woman is standing in front of a table with a dog sitting on the floor next to her.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 21,
+      "start_frame": 2100,
+      "end_frame": 2190,
+      "start_time": "00:01:45",
+      "end_time": "00:01:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a laptop and a dog sitting on the floor in front of a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting on a table with a laptop and a cat sitting on a table with a laptop and a dog sitting",
+      "scores": {},
+      "best_option": null,
+      "best_confidence": null,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 22,
+      "start_frame": 2200,
+      "end_frame": 2290,
+      "start_time": "00:01:50",
+      "end_time": "00:01:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a person holding a box of food\",\"people\\_objects\":\"A person holding a box of food\",\"actions\":\"The person opens the box and takes out the food.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 23,
+      "start_frame": 2300,
+      "end_frame": 2390,
+      "start_time": "00:01:55",
+      "end_time": "00:02:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a person holding a box of food in front of a mirror\",\"people\\_objects\":\"A person holding a box of food in front of a mirror\",\"actions\":\"A person holding a box of food in front of a mirror\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 24,
+      "start_frame": 2400,
+      "end_frame": 2490,
+      "start_time": "00:02:00",
+      "end_time": "00:02:05",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs\",\"people\\_objects\":\"A person holding a box of food and a camera\",\"actions\":\"The person opens the box and takes out the food, then puts it on the table. They also take out a camera and start filming the food.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 25,
+      "start_frame": 2500,
+      "end_frame": 2590,
+      "start_time": "00:02:05",
+      "end_time": "00:02:10",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Kitchen\",\"people_objects\":\"People, objects, and actions in the kitchen\",\"actions\":\"A person opens a refrigerator, takes out a box, and leaves the room.\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 26,
+      "start_frame": 2600,
+      "end_frame": 2690,
+      "start_time": "00:02:10",
+      "end_time": "00:02:15",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Kitchen\",\"people_objects\":\"People, objects, and actions in the kitchen\",\"actions\":\"A person opens the fridge, takes out a box, and leaves the room.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 27,
+      "start_frame": 2700,
+      "end_frame": 2790,
+      "start_time": "00:02:15",
+      "end_time": "00:02:20",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a refrigerator\",\"people_objects\":\"A person standing in front of a refrigerator and a dog sitting on the floor\",\"actions\":\"A person taking out a box from the refrigerator and a dog walking around the room\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.3, \"D\":0.3}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.3,
+        "D": 0.3
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 28,
+      "start_frame": 2800,
+      "end_frame": 2890,
+      "start_time": "00:02:20",
+      "end_time": "00:02:25",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a refrigerator\",\"people_objects\":\"A person standing in front of a refrigerator and a woman sitting at a table with a laptop\",\"actions\":\"A person taking out a carton of almond milk from the refrigerator and a woman opening a package of food on the table\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.3, \"D\":0.3}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.3,
+        "D": 0.3
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 29,
+      "start_frame": 2900,
+      "end_frame": 2990,
+      "start_time": "00:02:25",
+      "end_time": "00:02:30",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a refrigerator\",\"people_objects\":\"A woman standing in front of a table with a bowl of food on it\",\"actions\":\"The woman opens the refrigerator and takes out a bowl of food. She then puts the bowl on the table and sits down.\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 30,
+      "start_frame": 3000,
+      "end_frame": 3090,
+      "start_time": "00:02:30",
+      "end_time": "00:02:35",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a refrigerator in the background\",\"people_objects\":\"A person standing in front of a table with a bowl of food on it\",\"actions\":\"A person taking a picture of the food on the table\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 31,
+      "start_frame": 3100,
+      "end_frame": 3190,
+      "start_time": "00:02:35",
+      "end_time": "00:02:40",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs\",\"people\\_objects\":\"A woman standing at a table with a box of food\",\"actions\":\"The woman opens the box and takes out the food. She then puts the box away in the fridge.\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 32,
+      "start_frame": 3200,
+      "end_frame": 3290,
+      "start_time": "00:02:40",
+      "end_time": "00:02:45",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs\",\"people\\_objects\":\"A woman standing at a table with a dog\",\"actions\":\"The woman is putting plates on the table and the dog is sitting on the floor\",\"scores\":{\"A\":0.6, \"B\":0.0, \"C\":0.0, \"D\":0.0}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 33,
+      "start_frame": 3300,
+      "end_frame": 3390,
+      "start_time": "00:02:45",
+      "end_time": "00:02:50",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Kitchen\",\"people_objects\":\"Woman, table, chairs, boxes, bowls, cups, vases, bottles, books, and a clock\",\"actions\":\"The woman is walking around the kitchen and putting things away. She is also seen standing at a table with a vase and a bowl. There are also boxes and bottles on the table. The woman is also seen holding a book and a vase.\",\"scores\":{\"A\":0.6, \"B\":0.3, \"C\":0.3, \"D\":0.3}}",
+      "scores": {
+        "A": 0.6,
+        "B": 0.3,
+        "C": 0.3,
+        "D": 0.3
+      },
+      "best_option": "A",
+      "best_confidence": 0.6,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 34,
+      "start_frame": 3400,
+      "end_frame": 3490,
+      "start_time": "00:02:50",
+      "end_time": "00:02:55",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"Kitchen\",\"people_objects\":\"Woman, table, chairs, bowls, cups, spoons, knives, and a vase\",\"actions\":\"The woman is standing in the kitchen and putting something on the table. She then takes something out of a box and puts it on the table. She also takes something out of a fridge and puts it on the table. She then takes something out of a cupboard and puts it on the table. She then takes something out of a bowl and puts it on the table. She then takes something out of a vase and puts it on the table. She then takes something out of a drawer and puts it on the table. She then takes something out of a box and puts it on the table. She then takes something out of a cupboard and puts it on the table. She then takes something out of a bowl and puts it on the table",
+      "scores": {},
+      "best_option": null,
+      "best_confidence": null,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 35,
+      "start_frame": 3500,
+      "end_frame": 3590,
+      "start_time": "00:02:55",
+      "end_time": "00:03:00",
+      "decision": "PASS",
+      "raw": "{\"scene\":\"A kitchen with a table and chairs and a woman standing in front of a table with a laptop and a dog sitting on the floor in front of a table with a laptop and a baby on a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of a table with a laptop and a dog sitting on a chair in front of",
+      "scores": {},
+      "best_option": null,
+      "best_confidence": null,
+      "confidence_threshold": 0.6
+    },
+    {
+      "chunk_index": 36,
+      "start_frame": 3590,
+      "end_frame": 3590,
+      "start_time": "00:03:00",
+      "end_time": "00:03:00",
+      "decision": "A",
+      "raw": "A",
+      "forced_final": true
+    }
+  ],
+  "first_trigger": {
+    "chunk_index": 36,
+    "start_frame": 3590,
+    "end_frame": 3590,
+    "start_time": "00:03:00",
+    "end_time": "00:03:00",
+    "decision": "A",
+    "raw": "A",
+    "forced_final": true
+  },
+  "forced_final": {
+    "chunk_index": 36,
+    "start_frame": 3590,
+    "end_frame": 3590,
+    "start_time": "00:03:00",
+    "end_time": "00:03:00",
+    "decision": "A",
+    "raw": "A",
+    "forced_final": true
+  }
+}
