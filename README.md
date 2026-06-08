@@ -14,6 +14,7 @@ Backup of LLM service evaluation code, streaming-video evaluation code, environm
   - `conda-list.txt`: full `conda list` snapshot
 - `lmms-eval/`: LMMS evaluation code copied from the local working tree.
 - `streaming_service_eval/`: added streaming-video evaluation code.
+- `external/`: third-party Flash-VStream source tree used by the streaming-video evaluation workflow, excluding its nested `.git` metadata and demo video.
 - `slurm_tasks/`: evaluation SLURM jobs.
 - `scripts/`: helper scripts for evaluation/data preparation.
 - `lmms_eval_outputs/`: existing evaluation results from `/mnt/users/fengbailong-20250924/lmms_eval_outputs`.
