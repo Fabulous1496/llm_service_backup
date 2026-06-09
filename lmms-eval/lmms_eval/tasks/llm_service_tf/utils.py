@@ -12,7 +12,7 @@ from typing import Dict, List, Optional
 # Default video root. It should contain:
 #   egolife_service_tf/egolife_service_tf_q1.mp4
 #   teleego_service_tf/teleego_service_tf_q1.mp4
-DEFAULT_VIDEO_ROOT = "/mnt/users/fengbailong-20250924/llm-service/videos"
+DEFAULT_VIDEO_ROOT = "/mnt/users/fengbailong-20250924/llm_service_timestamp/videos"
 VIDEO_ROOT = Path(os.getenv("SERVICE_TF_VIDEO_ROOT", DEFAULT_VIDEO_ROOT))
 TIMESTAMP_ROOT = Path(os.getenv("SERVICE_TF_TIMESTAMP_ROOT", "/mnt/users/fengbailong-20250924/Video_timestamp"))
 

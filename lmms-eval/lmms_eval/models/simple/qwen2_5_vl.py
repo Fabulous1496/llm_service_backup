@@ -167,6 +167,17 @@ class Qwen2_5_VL(lmms):
                 new_list.append(j)
         return new_list
 
+    def _build_video_kwargs(self):
+        video_kwargs = {
+            "max_pixels": self.max_pixels,
+            "min_pixels": self.min_pixels,
+        }
+        if self.fps is not None:
+            video_kwargs["fps"] = self.fps
+        else:
+            video_kwargs["nframes"] = self.max_num_frames
+        return video_kwargs
+
     def _encode_image_data_url(self, image: Image.Image) -> str:
         return encode_image_to_data_url(
             image,
@@ -220,6 +231,7 @@ class Qwen2_5_VL(lmms):
                 if "<image>" in contexts[i]:
                     contexts[i] = contexts[i].replace("<image>", "")
 
+            video_kwargs = self._build_video_kwargs()
             batched_messages = []
             for i, context in enumerate(contexts):
                 if "<image>" in context:
@@ -242,8 +254,7 @@ class Qwen2_5_VL(lmms):
                                 {
                                     "type": "video",
                                     "video": visual,
-                                    "max_pixels": self.max_pixels,
-                                    "min_pixels": self.min_pixels,
+                                    **video_kwargs,
                                 }
                             )
                         elif isinstance(visual, Image.Image):  # Handle both single and multiple images
@@ -289,7 +300,7 @@ class Qwen2_5_VL(lmms):
 
             texts = self.processor.apply_chat_template(batched_messages, tokenize=False, add_generation_prompt=True)
             image_inputs, video_inputs = process_vision_info(batched_messages)
-            if video_inputs is not None:
+            if video_inputs is not None and self.fps is None:
                 total_frames = video_inputs[0].shape[0]
                 indices = np.linspace(0, total_frames - 1, self.max_num_frames, dtype=int)
                 # Ensure unique indices if linspace produces duplicates for few frames
@@ -434,6 +445,7 @@ class Qwen2_5_VL(lmms):
                     visuals_list = batched_visuals
                     contexts = list(batched_contexts)
 
+                video_kwargs = self._build_video_kwargs()
                 for i in range(len(contexts)):
                     if "<image>" in contexts[i]:
                         contexts[i] = contexts[i].replace("<image>", "")
@@ -458,8 +470,7 @@ class Qwen2_5_VL(lmms):
                                     {
                                         "type": "video",
                                         "video": visual,
-                                        "max_pixels": self.max_pixels,
-                                        "min_pixels": self.min_pixels,
+                                        **video_kwargs,
                                     }
                                 )
                             elif isinstance(visual, Image.Image):
@@ -505,7 +516,7 @@ class Qwen2_5_VL(lmms):
 
                 texts = [self.processor.apply_chat_template(msg, tokenize=False, add_generation_prompt=True) for msg in batched_messages]
                 image_inputs, video_inputs = process_vision_info(batched_messages)
-                if video_inputs is not None:
+                if video_inputs is not None and self.fps is None:
                     total_frames = video_inputs[0].shape[0]
                     indices = np.linspace(0, total_frames - 1, self.max_num_frames, dtype=int)
                     indices = np.unique(indices)

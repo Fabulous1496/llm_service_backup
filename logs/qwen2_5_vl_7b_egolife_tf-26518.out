@@ -1,0 +1,101 @@
+节点: lyg0311
+CUDA_VISIBLE_DEVICES=4,5
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-db4c12d9-bceb-b6a7-4b88-219ddd5bca04)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-8a41e587-68f4-bc1a-a8ff-b5a97086982e)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-1a9f7ce1-e704-fac4-045d-8d374cdc8e09)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5cd92b09-b569-65c3-d7a9-f2fe67119a3d)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-6da72383-e21b-5424-e997-d770c82f5a07)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-47d2dcfd-c411-81b0-27c5-168369436bc4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-afe86adc-e76e-f2aa-1e5f-7d7835d8bcc1)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-13d870b3-729d-cb1d-aa41-e17fb3452371)
+当前 Python: /mnt/public/apps/miniconda3/envs/lmms-eval/bin/python
+Python 3.12.13
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+                         /home/fengbailong-20250924/miniconda3
+AKS                      /home/fengbailong-20250924/miniconda3/envs/AKS
+SeViLA                   /home/fengbailong-20250924/miniconda3/envs/SeViLA
+lmms-eval                /home/fengbailong-20250924/miniconda3/envs/lmms-eval
+base                     /mnt/public/apps/miniconda3
+AE                       /mnt/public/apps/miniconda3/envs/AE
+LPRNet                   /mnt/public/apps/miniconda3/envs/LPRNet
+cfdscore                 /mnt/public/apps/miniconda3/envs/cfdscore
+clipaway                 /mnt/public/apps/miniconda3/envs/clipaway
+cmmd                     /mnt/public/apps/miniconda3/envs/cmmd
+codex-env                /mnt/public/apps/miniconda3/envs/codex-env
+dLLM                     /mnt/public/apps/miniconda3/envs/dLLM
+efficient_lora           /mnt/public/apps/miniconda3/envs/efficient_lora
+evaluate                 /mnt/public/apps/miniconda3/envs/evaluate
+fastwam                  /mnt/public/apps/miniconda3/envs/fastwam
+flash-vstream            /mnt/public/apps/miniconda3/envs/flash-vstream
+flux                     /mnt/public/apps/miniconda3/envs/flux
+gcpo_janus               /mnt/public/apps/miniconda3/envs/gcpo_janus
+gcpo_llamagen            /mnt/public/apps/miniconda3/envs/gcpo_llamagen
+grounding                /mnt/public/apps/miniconda3/envs/grounding
+hypir                    /mnt/public/apps/miniconda3/envs/hypir
+kelin                    /mnt/public/apps/miniconda3/envs/kelin
+lama-py39                /mnt/public/apps/miniconda3/envs/lama-py39
+llada_v                  /mnt/public/apps/miniconda3/envs/llada_v
+lmms-eval            *   /mnt/public/apps/miniconda3/envs/lmms-eval
+logic                    /mnt/public/apps/miniconda3/envs/logic
+lsdir-sam2               /mnt/public/apps/miniconda3/envs/lsdir-sam2
+motiondirector           /mnt/public/apps/miniconda3/envs/motiondirector
+objectclear              /mnt/public/apps/miniconda3/envs/objectclear
+of_env                   /mnt/public/apps/miniconda3/envs/of_env
+omnieraser               /mnt/public/apps/miniconda3/envs/omnieraser
+omnipaint                /mnt/public/apps/miniconda3/envs/omnipaint
+outpainting-env          /mnt/public/apps/miniconda3/envs/outpainting-env
+ppt                      /mnt/public/apps/miniconda3/envs/ppt
+qvg                      /mnt/public/apps/miniconda3/envs/qvg
+qwen25vl                 /mnt/public/apps/miniconda3/envs/qwen25vl
+rala-explore             /mnt/public/apps/miniconda3/envs/rala-explore
+repaint                  /mnt/public/apps/miniconda3/envs/repaint
+ropecraft                /mnt/public/apps/miniconda3/envs/ropecraft
+smarteraser              /mnt/public/apps/miniconda3/envs/smarteraser
+swift                    /mnt/public/apps/miniconda3/envs/swift
+swift_pack               /mnt/public/apps/miniconda3/envs/swift_pack
+synthtext                /mnt/public/apps/miniconda3/envs/synthtext
+timechat                 /mnt/public/apps/miniconda3/envs/timechat
+vbench                   /mnt/public/apps/miniconda3/envs/vbench
+
+[32m2026-06-08 16:48:48[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate[0m:[36m475[0m - [1mVerbosity set to INFO[0m
+[32m2026-06-08 16:49:01[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate_single[0m:[36m594[0m - [1mEvaluation tracker args: {'output_path': '/mnt/users/fengbailong-20250924/lmms_eval_outputs/Qwen2.5-VL-7B/tf'}[0m
+[32m2026-06-08 16:49:01[0m | [1mINFO    [0m | [36mlmms_eval.__main__[0m:[36mcli_evaluate_single[0m:[36m678[0m - [1mSelected Tasks: ['egolife_service_tf'][0m
+[32m2026-06-08 16:49:01[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36msimple_evaluate[0m:[36m323[0m - [1mSetting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234[0m
+[32m2026-06-08 16:49:30[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36mevaluate[0m:[36m865[0m - [1mRunning on rank 0 (local rank 0)[0m
+[32m2026-06-08 16:49:30[0m | [1mINFO    [0m | [36mlmms_eval.api.task[0m:[36mbuild_all_requests[0m:[36m469[0m - [1mBuilding contexts for egolife_service_tf on rank 0...[0m
+[32m2026-06-08 16:49:31[0m | [1mINFO    [0m | [36mlmms_eval.evaluator[0m:[36mevaluate[0m:[36m994[0m - [1mRunning generate_until requests[0m
+[32m2026-06-09 09:36:52[0m | [1mINFO    [0m | [36mlmms_eval.models.model_utils.gen_metrics[0m:[36mlog_metrics[0m:[36m136[0m - [1mMetric summary - Total elapsed time: 31164.109s, Total gen tokens: 14820, Avg speed: 0.5 tokens/s, Additional metrics: rank: 0[0m
+[32m2026-06-09 09:36:57[0m | [1mINFO    [0m | [36mlmms_eval.loggers.evaluation_tracker[0m:[36msave_results_aggregated[0m:[36m187[0m - [1mSaving results aggregated[0m
+[32m2026-06-09 09:36:57[0m | [1mINFO    [0m | [36mlmms_eval.loggers.evaluation_tracker[0m:[36msave_results_samples[0m:[36m300[0m - [1mSaving samples to /mnt/users/fengbailong-20250924/lmms_eval_outputs/Qwen2.5-VL-7B/tf/models__Qwen2.5-VL-7B-Instruct/20260608_164901_samples_egolife_service_tf.jsonl[0m
+qwen2_5_vl (pretrained=./models/Qwen2.5-VL-7B-Instruct,fps=1), gen_kwargs: (), limit: None, offset: 0, num_fewshot: None, batch_size: 1
+
+LMMs-Eval: Probing Intelligence in the Real World
+> Good evaluation shapes what we build next.
+
+branch: unknown
+commit: unknown
+
+|      Tasks       |Filter|n-shot|             Metric             |   |Value |   |Stderr|Stderr_CLT|
+|------------------|------|-----:|--------------------------------|---|-----:|---|------|---------:|
+|egolife_service_tf|none  |     0|acc                             |↑  |0.4725|±  |N/A   |    0.0104|
+|egolife_service_tf|none  |     0|em                              |↑  |0.4725|±  |N/A   |    0.0104|
+|egolife_service_tf|none  |     0|f1                              |↑  |0.4725|±  |N/A   |    0.0104|
+|egolife_service_tf|none  |     0|service_rate_10s_full_20s_linear|↑  |0.5302|±  |N/A   |       NaN|
+|egolife_service_tf|none  |     0|service_rate_15s_full_30s_linear|↑  |0.5556|±  |N/A   |       NaN|
+|egolife_service_tf|none  |     0|service_rate_30s_linear         |↑  |0.4365|±  |N/A   |       NaN|
+|egolife_service_tf|none  |     0|service_rate_45s_linear         |↑  |0.4815|±  |N/A   |       NaN|
+
+
+Throughput Summary
+
+|      Metric      |  Value   |  Unit  |
+|------------------|---------:|--------|
+|total_gen_tokens  |14820.0000|tokens  |
+|total_elapsed_time|31164.1086|seconds |
+|avg_speed         |    0.4755|tokens/s|
+|avg_rank          |    0.0000|varies  |
+
